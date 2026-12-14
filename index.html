@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunrise Bakery</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #fff8ef; color: #3b2a1a; line-height: 1.5; }
+  main { max-width: 32rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  h1 { text-align: center; margin: 0.5rem 0 0.25rem; }
+  .tag { text-align: center; margin: 0 0 1.5rem; }
+  h2 { border-bottom: 2px solid #e0b87a; padding-bottom: 0.25rem; }
+  ul.menu { list-style: none; padding: 0; margin: 0; }
+  ul.menu li { display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px dotted #c9a876; }
+  .btn { display: block; text-align: center; padding: 0.9rem 1rem; border-radius: 0.5rem; text-decoration: none; font-weight: 600; margin: 1rem 0; }
+  .maps { background: #fff; border: 2px solid #3b2a1a; color: #3b2a1a; }
+  .wa { background: #1fa855; color: #fff; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Sunrise Bakery</h1>
+  <p class="tag">Fresh bread and cakes, baked every morning. (Sample bakery.)</p>
+
+  <section id="menu">
+    <h2>Menu</h2>
+    <ul class="menu">
+      <li><span>Butter croissant</span><span>₹60</span></li>
+      <li><span>Sourdough loaf</span><span>₹180</span></li>
+      <li><span>Chocolate cake slice</span><span>₹120</span></li>
+      <li><span>Cinnamon roll</span><span>₹80</span></li>
+      <li><span>Masala puff</span><span>₹40</span></li>
+    </ul>
+  </section>
+
+  <section id="location">
+    <h2>Location</h2>
+    <p>12 Baker Street, Indiranagar, Bengaluru 560038</p>
+    <a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=12+Baker+Street+Indiranagar+Bengaluru+560038">Open in Maps</a>
+  </section>
+
+  <section id="order">
+    <h2>Order</h2>
+    <a class="btn wa" href="https://wa.me/919800000000?text=Hello%2C%20I%20would%20like%20to%20order">Order on WhatsApp</a>
+  </section>
+</main>
+</body>
+</html>
