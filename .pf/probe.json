@@ -1,0 +1,5 @@
+{
+  "url": "https://bpract-labs.github.io/test-bakery/build.json",
+  "expect_path": "build.sha",
+  "expect_value": "{sha}"
+}

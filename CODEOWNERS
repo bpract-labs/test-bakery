@@ -1,0 +1,11 @@
+# Protected paths: a change here needs the owner's review before it can merge (CONTRACT 5.C).
+# The default branch ruleset requires code owner review.
+/.pf/ @bpract-labs
+/.github/ @bpract-labs
+/scripts/ @bpract-labs
+/CODEOWNERS @bpract-labs
+/DEPLOY-TRUTH.md @bpract-labs
+package-lock.json @bpract-labs
+pnpm-lock.yaml @bpract-labs
+yarn.lock @bpract-labs
+/migrations/ @bpract-labs

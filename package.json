@@ -1,0 +1,8 @@
+{
+  "name": "test-bakery",
+  "private": true,
+  "description": "One-page site for a test bakery. No dependencies: the test script uses the test runner built into Node.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
