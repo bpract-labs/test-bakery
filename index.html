@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test Bakery</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; padding: 1rem; line-height: 1.5; color: #2b2118; background: #fff8ee; }
+  main { max-width: 32rem; margin: 0 auto; }
+  h1 { margin-top: 0; }
+  ul { list-style: none; padding: 0; }
+  li { display: flex; justify-content: space-between; padding: .6rem 0; border-bottom: 1px solid #e6d6bd; font-size: 1.1rem; }
+  .btn { display: block; box-sizing: border-box; width: 100%; padding: .9rem; margin: .75rem 0; text-align: center; font-size: 1.1rem; border-radius: .5rem; text-decoration: none; color: #fff; background: #8a4b1f; }
+  .btn.wa { background: #1a7f43; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Test Bakery</h1>
+  <p>A sample bakery. The name, menu, address and phone number are sample content.</p>
+
+  <section>
+    <h2>Menu</h2>
+    <ul>
+      <li><span>Butter croissant</span><span>&#8377;80</span></li>
+      <li><span>Sourdough loaf</span><span>&#8377;220</span></li>
+      <li><span>Chocolate brownie</span><span>&#8377;120</span></li>
+      <li><span>Cinnamon roll</span><span>&#8377;90</span></li>
+      <li><span>Plain bun</span><span>&#8377;30</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Location</h2>
+    <p>Connaught Place, New Delhi 110001</p>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Connaught+Place+New+Delhi">Open in Maps</a>
+  </section>
+
+  <section>
+    <h2>Order</h2>
+    <a class="btn wa" href="https://wa.me/919999900000?text=Hello%2C%20I%20would%20like%20to%20order">Order on WhatsApp</a>
+  </section>
+</main>
+</body>
+</html>
