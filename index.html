@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample Bakery</title>
+<meta name="description" content="Menu, location and WhatsApp ordering for Sample Bakery, a test bakery.">
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #fff8ef; color: #3b2a1e; line-height: 1.5; }
+  main { max-width: 32rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  h1 { font-size: 2rem; margin: 0 0 .25rem; }
+  h2 { font-size: 1.25rem; margin: 2rem 0 .5rem; border-bottom: 2px solid #e6cfae; padding-bottom: .25rem; }
+  .tag { margin: 0; color: #7a5c42; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0; border-bottom: 1px solid #f0e2cc; }
+  .price { font-weight: 600; white-space: nowrap; }
+  .btn { display: block; text-align: center; padding: .9rem 1rem; border-radius: .5rem; font-weight: 600; text-decoration: none; margin-top: .75rem; }
+  .maps { background: #3b2a1e; color: #fff; }
+  .wa { background: #1fa855; color: #fff; }
+  .note { font-size: .85rem; color: #7a5c42; margin-top: 2rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Sample Bakery</h1>
+    <p class="tag">Fresh bread and cakes, baked every morning.</p>
+  </header>
+
+  <section id="menu">
+    <h2>Menu</h2>
+    <ul>
+      <li><span>Butter croissant</span><span class="price">₹60</span></li>
+      <li><span>Whole wheat loaf</span><span class="price">₹90</span></li>
+      <li><span>Chocolate muffin</span><span class="price">₹70</span></li>
+      <li><span>Cinnamon roll</span><span class="price">₹80</span></li>
+      <li><span>Plum cake (500 g)</span><span class="price">₹350</span></li>
+    </ul>
+  </section>
+
+  <section id="location">
+    <h2>Location</h2>
+    <p>12 Baker Street, Sample Town, 560001</p>
+    <a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=12+Baker+Street+Sample+Town+560001" target="_blank" rel="noopener">Open in Maps</a>
+  </section>
+
+  <section id="order">
+    <h2>Order</h2>
+    <a class="btn wa" href="https://wa.me/919999999999?text=Hello%2C%20I%20would%20like%20to%20order" target="_blank" rel="noopener">Order on WhatsApp</a>
+  </section>
+
+  <p class="note">Sample content: this bakery, its address and phone number are not real.</p>
+</main>
+</body>
+</html>
